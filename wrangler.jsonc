@@ -3,8 +3,5 @@
   "name": "vike-books-optimized",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat"],
-  "main": "vike:server",
-  "kv_namespaces": [
-    { "binding": "CATALOG_CACHE", "id": "9c7fc9d39b3d401db99e1680240bef06" }
-  ]
+  "main": "vike:server"
 }
